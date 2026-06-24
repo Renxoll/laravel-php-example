@@ -17,6 +17,8 @@ return new class extends Migration
             $table->text('descripcion')->nullable();
             $table->timestamps();
         });
+
+
     }
 
     /**

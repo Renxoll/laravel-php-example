@@ -15,7 +15,9 @@
         @foreach ($productos as $producto)
             <div>
                 <p><strong>{{ $producto->nombre }}</strong> - ${{ $producto->precio }}</p>
-                <p>{{ $producto->descripcion }}</p>
+                <p>{{ $producto->descripcion }}</p> <p><strong>{{$producto->categoria->nombre}}</strong></p>
+
+
 
                 <a href="{{ route('productos.edit', $producto) }}">Editar</a>
 
